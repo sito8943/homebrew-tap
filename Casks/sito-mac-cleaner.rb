@@ -2,9 +2,9 @@
 cask "sito-mac-cleaner" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.6.0"
-  sha256 arm:   "dfabb33ddea33f0a413b87a7f3f08cc63c0fb6cac6d942891646608c71d0401b",
-         intel: "265b61a7fab0cadc1c638176244fe3819198e58eadc8976b204526e952abe26c"
+  version "0.7.0"
+  sha256 arm:   "d05d2c051bf4e79624ed4eefbeb205a8d14fa09d65c32b91db3135a8ca5436ca",
+         intel: "d9ec0b3cf446da1ce03bbc7615f6fbd94b44d1c2aeb22096e24b3e240085fa2d"
 
   url "https://github.com/sito8943/sito-mac-cleaner/releases/download/v#{version}/Sito.Mac.Cleaner_#{version}_#{arch}.dmg"
   name "Sito Mac Cleaner"
